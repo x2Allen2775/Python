@@ -1,0 +1,112 @@
+#This is my first python project
+print("I like Pizza!")
+print("Its really good.")
+
+#Variable(((((((((((((((((((((((())))))))))))))))))))))))
+#Stings these can include everythging nos characters text etc but integers will be signified as characters..
+
+firstname="Bro"
+food="pizza"
+email="hardiksingh2775@gmail.com"
+
+
+#Integers not should be in quotes
+age=25 
+quantity=273467823
+#Double quotes or single doesnt really matter
+#float (no with decimals(only 1 decimal))
+price=24637.2736473
+gpa=7.9
+distance=5.6
+
+#Boolean (only two option False or True)
+isstudent= True
+if isstudent:
+    print("You are a student")
+else:
+    print("You are not a student")
+
+
+
+print(firstname)
+#only name of the variable not in quotes
+
+#fstring this is very common
+print(f"Hello {firstname}")
+print(f"You like {food}")
+print(f"Your Email is {email}")
+print(f"Your age is {age}")
+#yaha age or jo bhi variable hai vo curly me lana jaruri hai kyuki ek to vo syntax hai dusra agar without me rakhdoge to text banjayega vo.
+# this is wrong as int variable cant be operated in print function.....print(f"You ar buying {quantity} bags")
+print("You are "+food+ " old")
+#this is right as its a string
+
+
+
+
+print(f"The price is ₹{price}")
+print(f"your result is {gpa} gpa")
+print(f"You travelled {distance} kilometers")
+
+
+
+#boolean continuation:-
+sale = True 
+if sale:
+    print("This item is for sale")
+else:
+    print("This item is NOT for sale")
+#((((((((((((((((((()))))))))))))))))))
+
+#typecasting
+
+
+name ="Hardik"
+age2=56
+gpa2=5.7
+student=True
+
+#type function helps us to know the kind of variable it is for eg
+
+type(name)
+type(age2)
+type(gpa2)
+type(student)
+# ye sahi hai par hame out up nahi dikhega kyuki isko ab hame print karna hoga
+print(type(name))
+print(type(age2))
+print(type(gpa2))
+print(type(student))
+
+#now we have to convert the variable by using str() int() float() bool()
+age2=float(age2)
+#this means the variable has been modified to float function now we can print it
+print(age2)
+#similarly
+gpa2= int(gpa2)
+print(gpa2)
+#by converting float to int it truncates the decimal part
+age2=str(age2)
+print(age2)
+print(type(age2))
+# when a string is convt into boolean variable it always gives us true but with no text meaning empty string it will give false for eg it can be used to check if someone has written their name or not...
+bla="hdscgsjh"
+bla_=""
+bla=bool(bla)
+bla_=bool(bla_)
+print(bla)
+print(bla_)
+#input() this is a function for accepting input from user and stores in string variable
+
+#input("What is your name")
+# make it a variable
+nameeg=input("What is your name?")
+ageeg=input("How old are you?")
+ageeg=int(ageeg)
+#as input stores as strg not int etcs
+#or we can directly create less code by directly defining our ageeg variable input like ageeg=int(input("How old are you?: "))
+ageeg=ageeg + 1
+print(f"Hello {nameeg}!")
+#f inside the string has to be applied if we are adding a variable inside that string if not then not required
+print("Happy Brithday")
+print(f"You are {ageeg} years old!")
